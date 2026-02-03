@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function remove(matn){
+            let start = 0;
+            let finish =matn.length-1;
+            for(let f = 0; f<matn.length; f++){
+                if(matn[f] !== " "){
+                    start = f;
+                    break;
+                }
+            }
+            for(let t =0; t<matn.length; t++){
+                if(matn[t] !== " "){
+                    finish = t;
+                }
+            }
+            return matn.slice(start,finish+1);
+        }
+        console.log(remove("    hello every one hope you all be over the moon      "));
+         
+        //
+
+        function jaBaJa(test){
+            let natija = test.split(" ").map(word=>{
+                let changh = '';
+                for(let i = word.length-1; i>=0; i--){
+                    changh += word[i];
+                }
+                return changh;
+            }).join(" ");
+            return natija;
+        }
+        console.log(jaBaJa("We are js class"));
+    </script>
+</body>
+</html>
